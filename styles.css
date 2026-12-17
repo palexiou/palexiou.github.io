@@ -199,7 +199,8 @@ h2 { font-size: clamp(2.2rem, 3.6vw, 3.1rem); }
 .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 2.2vw, 2rem); }
 .projects article { display: flex; flex-direction: column; align-items: flex-start; }
 .projects p { padding-bottom: 1.2rem; }
-.projects .badge { margin-top: auto; min-height: 2.15rem; font-size: .84rem; text-wrap: balance; }
+.projects .resources { margin-top: auto; }
+.projects .resources .badge { min-height: 2.15rem; font-size: .84rem; }
 article, .papers li { position: relative; }
 .illustration { display: block; width: 100%; height: auto; margin-bottom: 1.35rem; border-radius: .9rem; }
 h3 { font-size: clamp(1.17rem, 1.61vw, 1.38rem); line-height: 1.32; font-weight: 650; letter-spacing: -.03em; }
@@ -207,13 +208,15 @@ h3 svg { font-size: .82em; margin-left: .1rem; color: var(--blue); }
 article p, footer p { margin-top: .55rem; }
 p + p { margin-top: 1em; }
 
-article a:not(.teaser)::after, .papers a::after {
+/* Only the primary link covers a card. Other badges and the teaser stay clickable. */
+.projects .resources a:first-child::after, .courses a::after, .papers a::after {
   content: "";
   position: absolute;
   inset: 0;
 }
 
-/* The teaser sits above the surrounding project link. */
+.projects .resources a + a { z-index: 1; }
+
 .teaser svg { fill: currentColor; }
 .badge.teaser { --badge-color: #14584f; }
 .illustration.teaser { position: relative; z-index: 1; }
@@ -370,6 +373,11 @@ footer .split { padding-block: var(--space); }
 }
 .bottom svg { transform: rotate(-45deg); margin-inline: .25rem .2em; }
 
+@media (max-width: 75rem) {
+  .projects .resources .badge { --pad: .5em; }
+  .projects .resources .badge span { padding-inline: .4em; }
+}
+
 @media (max-width: 65rem) {
   .wrap { width: 90%; }
   .bar, nav { gap: 1.5rem; }
@@ -378,8 +386,9 @@ footer .split { padding-block: var(--space); }
   .portrait img { width: 72%; }
 }
 
-@media (45rem < width <= 56rem) {
-  .projects .badge { min-height: 2.85rem; }
+@media (45rem < width < 62rem) {
+  /* Keep the Paper badges together on a second row in narrow columns. */
+  .projects .resources { max-width: 14rem; }
 }
 
 @media (max-width: 53rem) {
