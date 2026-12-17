@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Panos Alexiou</title>
+  <meta name="description" content="Research software, datasets, collaborations and teaching projects by Panos Alexiou and colleagues.">
+  <link rel="canonical" href="https://palexiou.github.io/projects.html">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="directory.js"></script>
+  <script defer src="teaser.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="envelope" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="3"/>
+      <path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"/>
+      <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+      <path d="M2 12h20"/>
+    </symbol>
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
+    </symbol>
+  </svg>
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" width="38" height="38" alt="">
+        Panos Alexiou
+      </a>
+      <nav aria-label="Main">
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#teaching">Teaching</a>
+        <a href="papers.html">Publications</a>
+      </nav>
+      <a class="contact-link" href="#contact">
+        <svg aria-hidden="true"><use href="#envelope"/></svg> Contact
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap directory">
+    <div class="section-heading">
+      <h1>Projects</h1>
+      <a class="more" href="https://github.com/BioGeMT">BioGeMT on GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <p>My collaborations and teaching projects, plus software and datasets from my teams at the University of Malta and CEITEC in Brno.</p>
+    <div class="filters" role="search" aria-label="Filter projects" hidden>
+      <input type="search" aria-label="Search projects" placeholder="Search projects">
+      <select aria-label="Filter by topic">
+        <option value="">All topics</option>
+      </select>
+      <output aria-live="polite"></output>
+    </div>
+
+    <section>
+      <h2>AI and genomic data</h2>
+      <ul>
+        <li>
+          <h3>Agentomics</h3>
+          <p>An AI agent that writes code, trains models on biomedical data and compares their predictions.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://agentomicsml.com/" aria-label="Website · Agentomics"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Website</a>
+            <a class="badge teaser" href="assets/agentomics-teaser.mp4" aria-label="Watch teaser · Agentomics, 20 seconds"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg></span>Watch teaser · 0:20</a>
+            <a class="badge github" href="https://github.com/BioGeMT/agentomics-ml" aria-label="GitHub · Agentomics"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1093/bioinformatics/btag250" aria-label="Paper · Agentomics"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>Genomic Benchmarks</h3>
+          <p>We built a collection of DNA datasets to compare how well AI models recognise patterns in new sequences. Our quality checks flag problems such as test sequences that a model has already seen in training.</p>
+          <dl class="series">
+            <dt>Collection</dt>
+            <dd class="resources">
+              <a class="badge resource" href="https://genomic-benchmarks.github.io/" aria-label="Website · Genomic Benchmarks"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Website</a>
+              <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/genomic_benchmarks" aria-label="GitHub · Genomic Benchmarks"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.1186/s12863-023-01123-8" aria-label="Paper · Genomic Benchmarks"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>Data</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/genomic-benchmarks/genomic-benchmarks-data" aria-label="GitHub · Genomic Benchmarks Data"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+            <dt>Quality checks (QC)</dt>
+            <dd class="resources">
+              <a class="badge resource" href="https://genomic-benchmarks.github.io/genomic-benchmarks-qc/" aria-label="Docs · Genomic Benchmarks QC"><span><svg aria-hidden="true"><use href="#book"/></svg></span>Docs</a>
+              <a class="badge github" href="https://github.com/genomic-benchmarks/genomic-benchmarks-qc" aria-label="GitHub · Genomic Benchmarks QC"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+            <dt>Audit reports</dt>
+            <dd class="resources">
+              <a class="badge resource" href="https://genomic-benchmarks.github.io/genomic-benchmarks-audit/" aria-label="Website · Genomic Benchmarks Audit"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Website</a>
+              <a class="badge github" href="https://github.com/genomic-benchmarks/genomic-benchmarks-audit" aria-label="GitHub · Genomic Benchmarks Audit"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+            <dt>Leaderboard</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/genomic-benchmarks/genomic-benchmarks-leaderboard" aria-label="GitHub · Genomic Benchmarks Leaderboard"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+          </dl>
+        </li>
+        <li>
+          <h3>ENNGene</h3>
+          <p>A graphical tool for building neural networks that recognise patterns in DNA and RNA.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/ENNGene" aria-label="GitHub · ENNGene"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1186/s12864-022-08414-x" aria-label="Paper · ENNGene"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>Fine-tuning transformers for genomics</h3>
+          <p>Tests how well models originally trained to work with text can learn to classify DNA sequences.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/paper_FineTuning_Transformers_For_Genomic_Tasks" aria-label="GitHub · Fine-tuning transformers for genomics"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1101/2022.02.07.479412" aria-label="Preprint · Fine-tuning transformers for genomics"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Preprint</a>
+          </div>
+        </li>
+        <li>
+          <h3>PENGUINN and PENGUINN-RNA</h3>
+          <p>Some stretches of DNA and RNA fold into four-stranded structures called G-quadruplexes. We use the sequence to predict where these structures can form.</p>
+          <dl class="series">
+            <dt>PENGUINN</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/penguinn" aria-label="GitHub · PENGUINN"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.3389/fgene.2020.568546" aria-label="Paper · PENGUINN"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>PENGUINN-RNA</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/PENGUINN-RNA" aria-label="GitHub · PENGUINN-RNA"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://www.muni.cz/en/research/publications/1860460" aria-label="Abstract · PENGUINN-RNA"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Abstract</a>
+            </dd>
+          </dl>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>RNA and gene regulation</h2>
+      <ul>
+        <li>
+          <h3>miRBind</h3>
+          <p>We predict where a microRNA attaches to an RNA message. With miRBind2, we also estimate how much this reduces gene activity. PHACT-miRBind explores what we can learn from the evolution of these binding sites.</p>
+          <dl class="series">
+            <dt>miRBind2</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/BioGeMT/miRBind_2.0" aria-label="GitHub · miRBind2"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.1093/bioinformatics/btag410" aria-label="Paper · miRBind2"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>PHACT-miRBind</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/BioGeMT/PHACT-miRBind" aria-label="GitHub · PHACT-miRBind"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge resource" href="https://doi.org/10.5281/zenodo.24529800" aria-label="Data · PHACT-miRBind"><span><svg aria-hidden="true"><use href="#book"/></svg></span>Data</a>
+            </dd>
+            <dt>miRBind</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/miRBind" aria-label="GitHub · miRBind"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.3390/genes13122323" aria-label="Paper · miRBind"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>Earlier CEITEC study</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/mirna_binding" aria-label="GitHub · Learning how microRNAs bind"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+          </dl>
+        </li>
+        <li>
+          <h3>Benchmarks for small RNA predictions</h3>
+          <p>miRBench tests whether a model can predict where microRNAs bind. fun-miRBench tests whether it can predict the resulting changes in gene activity. With siRBench, we compare predictions of how effectively short interfering RNAs can silence a gene.</p>
+          <dl class="series">
+            <dt>miRBench</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/BioGeMT/miRBench_paper" aria-label="GitHub · miRBench"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge resource" href="https://github.com/BioGeMT/miRBench_Leaderboard" aria-label="Results · miRBench"><span><svg aria-hidden="true"><use href="#book"/></svg></span>Results</a>
+              <a class="badge" href="https://doi.org/10.1093/bioinformatics/btaf233" aria-label="Paper · miRBench"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>fun-miRBench</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/BioGeMT/fun-miRBench" aria-label="GitHub · fun-miRBench"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge resource" href="https://doi.org/10.5281/zenodo.20557594" aria-label="Data · fun-miRBench"><span><svg aria-hidden="true"><use href="#book"/></svg></span>Data</a>
+            </dd>
+            <dt>siRBench</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/dimostzim/siRBench" aria-label="GitHub · siRBench"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.1093/bioinformatics/btag819" aria-label="Paper · siRBench"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+          </dl>
+        </li>
+        <li>
+          <h3>MuStARD and pre-miRBench</h3>
+          <p>MuStARD looks for regions of DNA that produce small RNAs. With pre-miRBench, we compare how well different methods recognise the longer RNA molecules that give rise to microRNAs across animal species.</p>
+          <dl class="series">
+            <dt>MuStARD</dt>
+            <dd class="resources">
+              <a class="badge" href="https://doi.org/10.1038/s41598-020-66454-3" aria-label="Paper · MuStARD"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+            </dd>
+            <dt>pre-miRBench</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/dimostzim/pre-miRBench" aria-label="GitHub · pre-miRBench"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+              <a class="badge" href="https://doi.org/10.64898/2026.09.30.755660" aria-label="Preprint · pre-miRBench"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Preprint</a>
+            </dd>
+          </dl>
+        </li>
+        <li>
+          <h3>HybriDetector</h3>
+          <p>Finds pairs of interacting RNA molecules in sequencing data.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/HybriDetector" aria-label="GitHub · HybriDetector"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1038/s41598-023-49757-z" aria-label="Paper · HybriDetector"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>RBP-Tar</h3>
+          <p>A searchable collection of sites where experiments found proteins attached to RNA.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/sb-ncbr/RBP-Tar" aria-label="GitHub · RBP-Tar"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.12688/f1000research.131014.3" aria-label="Paper · RBP-Tar"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>RNAkinet</h3>
+          <p>Uses electrical signals from RNA sequencing to distinguish newly made RNA from older molecules.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/maragkakislab/rnakinet" aria-label="GitHub · RNAkinet"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1093/nargab/lqae116" aria-label="Paper · RNAkinet"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>PostGram</h3>
+          <p>Studies whether the location of RNA inside a cell helps explain how the cell uses that RNA.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/BioGeMT/PostGram" aria-label="GitHub · PostGram"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sequence analysis</h2>
+      <ul>
+        <li>
+          <h3>ParaDISM</h3>
+          <p>Works out which gene a short piece of DNA came from when several genes look almost identical.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/BioGeMT/ParaDISM" aria-label="GitHub · ParaDISM"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.1186/s12859-026-06701-y" aria-label="Paper · ParaDISM"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>DiscrimAlign</h3>
+          <p>Learns how to score differences and gaps when comparing two biological sequences.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/BioGeMT/DiscrimAlign" aria-label="GitHub · DiscrimAlign"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge" href="https://doi.org/10.4230/LIPIcs.WABI.2026.17" aria-label="Paper · DiscrimAlign"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+        <li>
+          <h3>Genomic region annotator</h3>
+          <p>Identifies which parts of a gene overlap a region of DNA.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/BioGeMT/genomic_region_annotator" aria-label="GitHub · Genomic region annotator"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+          </div>
+        </li>
+        <li>
+          <h3>CATSNAP</h3>
+          <p>Checks whether different versions of the same protein are shared across species.</p>
+          <div class="resources">
+            <a class="badge" href="https://doi.org/10.1111/nph.18799" aria-label="Paper · CATSNAP"><span><img src="assets/google-scholar.svg" width="16" height="16" alt=""></span>Paper</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Research programmes</h2>
+      <ul>
+        <li>
+          <h3>Bioinformatics for Genomics in Malta (BioGeMT)</h3>
+          <p>The programme I lead at the University of Malta, bringing together researchers who analyse genetic data and train students.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/" aria-label="University · Bioinformatics for Genomics in Malta (BioGeMT)"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>University</a>
+            <a class="badge github" href="https://github.com/BioGeMT" aria-label="GitHub · Bioinformatics for Genomics in Malta (BioGeMT)"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/research/" aria-label="Grants · Bioinformatics for Genomics in Malta (BioGeMT)"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Grants</a>
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/newsevents/" aria-label="Events · Bioinformatics for Genomics in Malta (BioGeMT)"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Events</a>
+          </div>
+        </li>
+        <li>
+          <h3>Data Integrity and Stewardship Cluster (DISC)</h3>
+          <p>I’m a member of DISC at the University of Malta. We work on ways for researchers to share and use sensitive health data while protecting the privacy and rights of research participants.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.um.edu.mt/clusters/disc/aboutus/" aria-label="About DISC"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>About DISC</a>
+            <a class="badge resource" href="https://www.um.edu.mt/clusters/disc/pillarsandprojects/" aria-label="Projects · DISC"><span><svg aria-hidden="true"><use href="#book"/></svg></span>Projects</a>
+            <a class="badge resource" href="https://www.um.edu.mt/clusters/disc/our-team/" aria-label="Team · DISC"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Team</a>
+          </div>
+        </li>
+        <li>
+          <h3>INTEG-RNA</h3>
+          <p>An international collaboration to train researchers in RNA biology.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://cordis.europa.eu/project/id/952541" aria-label="Website · INTEG-RNA"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Website</a>
+          </div>
+        </li>
+        <li>
+          <h3>The language of DNA</h3>
+          <p>An EU-funded project at CEITEC on recognising regions of DNA that control gene activity.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.muni.cz/en/research/projects/53828" aria-label="Project · The language of DNA"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Project</a>
+          </div>
+        </li>
+        <li>
+          <h3>Deep learning for DNA and RNA</h3>
+          <p>My EMBO project at CEITEC on learning patterns in genetic sequences.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.muni.cz/en/research/projects/52568" aria-label="Project · Deep learning for DNA and RNA"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Project</a>
+          </div>
+        </li>
+        <li>
+          <h3>How proteins recognise RNA</h3>
+          <p>An EU-funded project at CEITEC on predicting where proteins will attach to RNA.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.muni.cz/en/research/projects/48147" aria-label="Project · How proteins recognise RNA"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Project</a>
+          </div>
+        </li>
+        <li>
+          <h3>MicroRNA binding beyond the seed</h3>
+          <p>A Czech Science Foundation project on binding sites that are missed when predictions rely on one short stretch of a microRNA.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.muni.cz/en/research/projects/45509" aria-label="Project · MicroRNA binding beyond the seed"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Project</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Teaching and outreach</h2>
+      <ul>
+        <li>
+          <h3>Machine learning for bioinformatics</h3>
+          <p>Interactive notebooks that introduce machine learning through problems in biology.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/palexiou/ML_Course_2026" aria-label="Materials · Machine learning for bioinformatics"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>Materials</a>
+          </div>
+        </li>
+        <li>
+          <h3>MALTAomics Summer School</h3>
+          <p>Hands-on workshops on reading genomes and analysing biological data.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/BioGeMT/MALTAomics-Summer-School" aria-label="Materials · MALTAomics Summer School"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>Materials</a>
+          </div>
+        </li>
+        <li>
+          <h3>BioGeMT seminar series</h3>
+          <p>Guest researchers discuss their work at the University of Malta, from studying microbes to using AI to analyse images of embryos.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/newsevents/seminarseries/" aria-label="Talks · BioGeMT seminar series"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Talks</a>
+          </div>
+        </li>
+        <li>
+          <h3>BioCode Club</h3>
+          <p>A University of Malta club where students learn programming through bioinformatics projects.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/newsevents/biocodeclub/" aria-label="Event · BioCode Club"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Event</a>
+          </div>
+        </li>
+        <li>
+          <h3>Genomics Hackathon</h3>
+          <p>A challenge for students to predict which RNA messages a microRNA will recognise.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/newsevents/genomicshackathon/" aria-label="Event · Genomics Hackathon"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Event</a>
+            <a class="badge github" href="https://github.com/BioGeMT/DLforGenomics" aria-label="Materials · Genomics Hackathon"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>Materials</a>
+          </div>
+        </li>
+        <li>
+          <h3>Benchmarking RNA models</h3>
+          <p>A BioHackathon Germany project testing what AI models learn from RNA sequences.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/genomic-benchmarks/biohackathon-germany-2026-rna-fm" aria-label="Materials · Benchmarking RNA models"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>Materials</a>
+          </div>
+        </li>
+        <li>
+          <h3>Deep learning tutorials at ECCB</h3>
+          <p>Workshop materials from our CEITEC group on analysing biological images and sequences and interpreting model predictions.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/ECCB2020" aria-label="2020 · Deep learning tutorials at ECCB"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>2020</a>
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/ECCB2021" aria-label="2021 · Deep learning tutorials at ECCB"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>2021</a>
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/ECCB2022" aria-label="2022 · Deep learning tutorials at ECCB"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>2022</a>
+          </div>
+        </li>
+        <li>
+          <h3>Courses at Masaryk University</h3>
+          <p>I taught bioinformatics, synthetic biology and genomic technologies in Brno. The university lists the courses by semester.</p>
+          <div class="resources">
+            <a class="badge resource" href="https://www.muni.cz/en/people/241340-panagiotis-alexiou/teaching" aria-label="Courses · Courses at Masaryk University"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Courses</a>
+          </div>
+        </li>
+        <li>
+          <h3>Interpreting neural networks for DNA sequences</h3>
+          <p>Jakub Poláček’s master’s project explored how to show which parts of a DNA sequence affect a model’s predictions.</p>
+          <div class="resources">
+            <a class="badge github" href="https://github.com/ML-Bioinfo-CEITEC/IoML" aria-label="GitHub · Interpreting neural networks for DNA sequences"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+          </div>
+        </li>
+        <li>
+          <h3>Science games in Malta</h3>
+          <p>Our BioGeMT team introduced visitors to proteins with a game at Science in the City. At KurżitàJiem, we used games to explain the link between genetics and heart disease.</p>
+          <dl class="series">
+            <dt>Science in the City</dt>
+            <dd class="resources">
+              <a class="badge github" href="https://github.com/BioGeMT/ScienceInTheCity" aria-label="GitHub · Science in the City"><span><img src="assets/github.svg" width="15" height="15" alt=""></span>GitHub</a>
+            </dd>
+            <dt>KurżitàJiem</dt>
+            <dd class="resources">
+              <a class="badge resource" href="https://www.um.edu.mt/projects/biogemt/newsevents/visitourstandatkuritajiem2024/" aria-label="Event · KurżitàJiem"><span><svg aria-hidden="true"><use href="#globe"/></svg></span>Event</a>
+            </dd>
+          </dl>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>Get in touch</h2>
+          <a class="email" href="mailto:panagiotis.alexiou@um.edu.mt">
+            <svg aria-hidden="true"><use href="#envelope"/></svg> panagiotis.alexiou@um.edu.mt
+          </a>
+        </div>
+        <div>
+          <h3>Dr Panagiotis Alexiou</h3>
+          <p>Department of Applied Biomedical Science<br>Faculty of Health Sciences<br>University of Malta, Msida, Malta</p>
+        </div>
+      </div>
+      <div class="bottom">
+        <span>© Panagiotis Alexiou</span>
+        <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

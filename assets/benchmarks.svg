@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 168" fill="none">
+  <defs>
+    <linearGradient id="lilac" x2="1" y2="1">
+      <stop stop-color="#f6f1ff"/><stop offset="1" stop-color="#e7dcff"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".7" fill="#9468d7" opacity=".38"/>
+    </pattern>
+    <pattern id="ticks" width="12" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 0v5" stroke="#7550b8" stroke-width="1.6"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity=".12"/>
+      <stop offset=".25" stop-color="white"/>
+      <stop offset=".75" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity=".12"/>
+    </linearGradient>
+    <mask id="window"><path fill="url(#fade)" d="M0 0h360v168H0z"/></mask>
+  </defs>
+  <path fill="url(#lilac)" d="M0 0h360v168H0z"/>
+  <path fill="url(#grid)" d="M0 0h360v168H0z"/>
+  <g mask="url(#window)">
+    <path d="M0 52h14v-5h12v-8h8v6h6v-8h6v-7h10v11h6v-6h5v9h8v4h7v4h8v-6h13v-7h7v-8h6v-6h5v4h6v6h11v9h7v6h14v-6h6v-9h7v-6h6v-8h6v-6h7v14h6v10h6v6h10v7h16v-5h7v-4h5v-6h6v-5h11v6h7v9h7v5h12v-7h11v-6h9v-7h9v-7h6v10h6v6h6v6h9v5h25v6H0z" fill="#bba0f4"/>
+    <path d="M0 63h360" stroke="#7751ba"/>
+    <path fill="url(#ticks)" d="M0 63h360v8H0z"/>
+    <g stroke-width="7" stroke-linecap="round">
+      <path stroke="#bca0f8" d="M-5 79h42m83 0h49m70 0h43M27 92h53m83 0h72m54 0h39M-5 105h38m60 0h80m114 0h70M51 118h44m51 0h64m88 0h42M1 131h51m90 0h29m34 0h66M22 144h81m92 0h39"/>
+      <path stroke="#8460da" d="M49 79h60m73 0h45m67 0h76M-6 92h21m78 0h58m96 0h30M46 105h32m108 0h87M-2 118h41m182 0h64M65 131h54m162 0h70m-106 13h68"/>
+      <path stroke="#5736b5" d="M109 118h25m-18 26h68m-1-13h10m94 13h19"/>
+    </g>
+    <rect x="176" y="12" width="20" height="144" rx="3" fill="#7950dd" fill-opacity=".08" stroke="#6b42ce" stroke-dasharray="3 3"/>
+    <path d="M186 75v8m0 5v8m0 5v8m0 5v8m0 5v8" stroke="#fc9758" stroke-width="5"/>
+  </g>
+</svg>
