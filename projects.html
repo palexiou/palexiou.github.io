@@ -7,6 +7,7 @@
   <meta name="description" content="Research software, datasets, collaborations and teaching projects by Panos Alexiou and colleagues.">
   <link rel="canonical" href="https://palexiou.github.io/projects.html">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script defer src="directory.js"></script>
   <script defer src="teaser.js"></script>
@@ -43,9 +44,20 @@
         <a href="index.html#teaching">Teaching</a>
         <a href="papers.html">Publications</a>
       </nav>
-      <a class="contact-link" href="#contact">
-        <svg aria-hidden="true"><use href="#envelope"/></svg> Contact
-      </a>
+      <div class="header-actions">
+        <a class="contact-link" href="#contact">
+          <svg aria-hidden="true"><use href="#envelope"/></svg> Contact
+        </a>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+            <g class="sun">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+            </g>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 

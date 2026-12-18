@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500">
+  <g fill="none" stroke-linecap="round" stroke-width="10">
+    <path d="M209 117h51" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M441 117h35" stroke="#4059be"/>
+    <path d="M494 117h17" stroke="#28a9a0" opacity="0.88"/>
+    <path d="M170 136h26" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M214 136h46" stroke="#f3a84f"/>
+    <path d="M441 136h67" stroke="#90b4e8" opacity="0.88"/>
+    <path d="M526 136h40" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M156 155h18" stroke="#90b4e8"/>
+    <path d="M192 155h49" stroke="#4059be"/>
+    <path d="M441 155h38" stroke="#4059be" opacity="0.88"/>
+    <path d="M497 155h32" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M103 174h71" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M192 174h45" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M441 174h68" stroke="#4059be" opacity="0.88"/>
+    <path d="M527 174h38" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M583 174h12" stroke="#90b4e8"/>
+    <path d="M102 193h33" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M153 193h41" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M212 193h24" stroke="#28a9a0"/>
+    <path d="M441 193h42" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M501 193h64" stroke="#f3a84f"/>
+    <path d="M583 193h10" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M85 212h50" stroke="#4059be" opacity="0.65"/>
+    <path d="M153 212h70" stroke="#4059be"/>
+    <path d="M241 212h19" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M441 212h16" stroke="#f3a84f" opacity="0.88"/>
+    <path d="M475 212h52" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M545 212h70" stroke="#f3a84f" opacity="0.88"/>
+    <path d="M88 231h48" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M154 231h76" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M248 231h12" stroke="#28a9a0"/>
+    <path d="M441 231h34" stroke="#28a9a0"/>
+    <path d="M493 231h73" stroke="#28a9a0"/>
+    <path d="M584 231h18" stroke="#f3a84f" opacity="0.88"/>
+    <path d="M620 231h27" stroke="#4059be"/>
+    <path d="M74 250h49" stroke="#90b4e8"/>
+    <path d="M141 250h57" stroke="#28a9a0" opacity="0.88"/>
+    <path d="M216 250h41" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M441 250h73" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M532 250h32" stroke="#90b4e8"/>
+    <path d="M582 250h33" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M54 269h22" stroke="#4059be" opacity="0.88"/>
+    <path d="M94 269h50" stroke="#90b4e8"/>
+    <path d="M162 269h42" stroke="#4059be" opacity="0.65"/>
+    <path d="M222 269h38" stroke="#4059be" opacity="0.88"/>
+    <path d="M441 269h23" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M482 269h57" stroke="#28a9a0" opacity="0.88"/>
+    <path d="M557 269h62" stroke="#4059be" opacity="0.65"/>
+    <path d="M64 288h18" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M100 288h47" stroke="#4059be"/>
+    <path d="M165 288h75" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M441 288h17" stroke="#90b4e8" opacity="0.88"/>
+    <path d="M476 288h67" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M561 288h33" stroke="#90b4e8"/>
+    <path d="M612 288h27" stroke="#28a9a0"/>
+    <path d="M83 307h77" stroke="#f3a84f" opacity="0.88"/>
+    <path d="M178 307h19" stroke="#90b4e8"/>
+    <path d="M215 307h30" stroke="#f3a84f"/>
+    <path d="M441 307h55" stroke="#4059be" opacity="0.65"/>
+    <path d="M514 307h20" stroke="#90b4e8"/>
+    <path d="M552 307h38" stroke="#f3a84f"/>
+    <path d="M608 307h29" stroke="#90b4e8"/>
+    <path d="M102 326h51" stroke="#f3a84f"/>
+    <path d="M171 326h23" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M212 326h25" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M441 326h16" stroke="#f3a84f" opacity="0.88"/>
+    <path d="M475 326h69" stroke="#90b4e8" opacity="0.65"/>
+    <path d="M562 326h20" stroke="#4059be"/>
+    <path d="M153 345h57" stroke="#4059be" opacity="0.65"/>
+    <path d="M228 345h32" stroke="#90b4e8" opacity="0.88"/>
+    <path d="M441 345h53" stroke="#f3a84f" opacity="0.65"/>
+    <path d="M512 345h16" stroke="#28a9a0" opacity="0.65"/>
+    <path d="M187 364h73" stroke="#90b4e8"/>
+    <path d="M441 364h32" stroke="#4059be" opacity="0.88"/>
+    <path d="M491 364h40" stroke="#f3a84f"/>
+    <path d="M222 383h38" stroke="#4059be" opacity="0.88"/>
+    <path d="M441 383h43" stroke="#4059be" opacity="0.65"/>
+    <path d="M502 383h26" stroke="#4059be" opacity="0.88"/>
+  </g>
+</svg>
